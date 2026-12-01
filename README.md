@@ -1,6 +1,6 @@
 # Custom-Tests
 
-Custom tests for [CIPP](https://cipp.app), maintained by Complea. Each file in `CustomTests/` is one test, exported as JSON.
+Custom tests for [CIPP](https://cipp.app), maintained by Complea. Each file in `CustomTests/` is one test, exported as JSON. See the [CIPP custom tests documentation](https://docs.cipp.app/user-documentation/tools/custom-tests) for how they work.
 
 ## Tests
 
